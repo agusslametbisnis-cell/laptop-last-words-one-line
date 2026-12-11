@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "You had 99% to find my charger. Ninety. Nine."
+LINE = "You had 99% to find my charger. Ninety-nine. Percent."
 
 
 def main() -> None:
